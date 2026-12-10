@@ -37,9 +37,9 @@
 		</developer>
 	</developers>
 	<properties>
-		<animal-sniffer-maven-plugin.version>1.29.1</animal-sniffer-maven-plugin.version>
+		<animal-sniffer-maven-plugin.version>1.29.2</animal-sniffer-maven-plugin.version>
 		<lwjgl.version>3.4.3</lwjgl.version>
-		<junit.version>5.14.4</junit.version>
+		<junit.version>5.14.5</junit.version>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 		<maven.compiler.release>8</maven.compiler.release>
